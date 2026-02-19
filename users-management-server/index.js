@@ -1,5 +1,5 @@
+// package required
 const express = require("express");
-// middleware required
 const cors = require("cors");
 const app = express();
 const port = process.env.PORT || 5000;
